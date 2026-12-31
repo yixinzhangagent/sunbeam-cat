@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>借过，猫要晒太阳</title>
+<meta name="description" content="太阳 30 秒后下山。挪开家具，让猫走到窗边的垫子上。">
+<meta name="theme-color" content="#e97a4f">
+<meta property="og:title" content="借过，猫要晒太阳">
+<meta property="og:description" content="太阳 30 秒后下山。挪开家具，让猫走到窗边的垫子上。">
+<meta property="og:image" content="cover.png">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <button id="btnMenu" class="pill" aria-label="选关"><span id="levelName">第 1 关</span></button>
+  <div id="clock" role="timer" aria-label="剩余秒数">30</div>
+  <button id="btnReset" class="pill">重来</button>
+</header>
+<main><svg id="room" viewBox="58 118 784 984" role="application" aria-label="房间。用 Tab 选家具，用方向键移动"></svg></main>
+<footer><p id="tip"></p></footer>
+<section id="result" hidden aria-live="polite">
+  <h2 id="resTitle"></h2><p id="resStars"></p><p id="resText"></p>
+  <div class="row"><button id="btnNext" class="big"></button><button id="btnAlt" class="big soft"></button></div>
+</section>
+<dialog id="menu"><div class="sheet">
+  <h1>借过，猫要晒太阳</h1>
+  <button id="btnDaily" class="big wide"></button>
+  <div id="levels"></div>
+  <h2>谁来晒太阳</h2><div id="cats"></div>
+  <div class="row"><button id="btnSound" class="big soft"></button><button id="btnClose" class="big">回到房间</button></div>
+</div></dialog>
+<dialog id="share"><div class="sheet">
+  <img id="shareImg" alt="改造前后对照图"><p>长按图片可以保存</p>
+  <div class="row"><button id="btnSave" class="big">保存图片</button><button id="btnShareClose" class="big soft">关闭</button></div>
+</div></dialog>
+<script src="levels.js"></script><script src="art.js"></script><script src="game.js"></script>
+</body>
+</html>
